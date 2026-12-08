@@ -24,11 +24,12 @@ Focused on building reliable software products, developing scalable systems, and
 ### GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=endrit1606&show_icons=true&theme=transparent&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=endrit1606&show_icons=true&hide_border=true&theme=github_dark" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=endrit1606&layout=compact&hide_border=true&theme=github_dark" />
 </p>
 
----
+### Contribution Streak
 
 <p align="center">
-  <sub>EZ Developing · Engineering Better Digital Solutions</sub>
+  <img src="https://streak-stats.demolab.com?user=endrit1606&theme=github-dark-blue&hide_border=true" />
 </p>
